@@ -13,7 +13,7 @@ body{
 
 /* Header styling */
 header{
-  background: rgb(239, 245, 255);
+  background: linear-gradient(to bottom, rgb(239, 245, 255), rgb(126, 173, 255));
   color: rgb(66, 66, 255);
 }
 
@@ -51,7 +51,7 @@ header p{
   overflow-x: auto;
   padding: 30px 20px;
   scroll-behavior: smooth;
-  background: linear-gradient(to bottom, rgb(27, 94, 180), rgb(15, 50, 120));
+  background: rgb(15, 50, 120);
 }
 
 /* Individual timeline card */
@@ -77,18 +77,18 @@ header p{
 /* Year and title container */
 .info{
   padding: 15px;
-  background: rgb(66, 120, 180);
+  background: rgb(51, 115, 233);
   border-bottom: 2px solid rgb(100, 150, 255);
 }
 
-.info h2{
-  font-size: 24px;
-  color: rgb(255, 200, 100);
+.container h2{
+  font-size: 36px;
+  color: rgb(220, 240, 255);
   margin-bottom: 5px;
 }
 
-.info h3{
-  font-size: 16px;
+.container h3{
+  font-size: 24px;
   color: rgb(220, 240, 255);
 }
 
@@ -102,8 +102,8 @@ header p{
 
 /* Paragraph/description styling */
 .media-element p{
-  padding: 15px;
-  font-size: 13px;
+  padding: 10px;
+  font-size: 20px;
   line-height: 1.5;
   color: rgb(220, 240, 255);
   flex-grow: 1;
@@ -113,5 +113,101 @@ header p{
 
 p{
   text-align: center;
-  font-size: 20px;
+  font-size: 25px;
+  padding: 36px;
+  color: rgb(220, 240, 255);
+}
+
+@media (max-width: 768px){
+  .container{
+    padding: 20px 10px;
+    gap: 15px;
+  }
+
+}
+
+.fill{
+  background: rgb(15, 50, 120);
+  border: 2px solid rgb(100, 150, 255);
+
+}
+.bottom-content {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background: rgb(15, 50, 120);
+  border: 2px solid rgb(100, 150, 255);
+}
+
+.bottom-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  height: 200px;
+  width: 100%;
+}
+
+.bottom-column {
+  flex: 1 1 calc(33.333% - 13.33px);
+  min-width: 220px;
+  padding: 30px 20px;
+  background: rgb(46, 90, 170);
+  border-radius: 8px;
+  color: rgb(240, 242, 255);
+
+}
+
+footer{
+  background: rgb(46, 46, 209);
+  color: lightblue;
+  padding: 15px;
+
+}
+
+h4{
+  font-size: 40px;
+  margin: 16px;
+  font: sans-serif;
+}
+
+h5{
+  font-size: 35px;
+  margin: 16px;
+  font: sans-serif;
+  text-decoration: underline;
+}
+
+h6{
+  font-size: 16px;
+  padding: 10px;
+  margin: 10px;
+  font: sans-serif;
+}
+
+.email{
+position: relative;
+margin: 0 auto;
+margin-left: 20px;
+width: 250px;
+height: 40px;
+}
+
+.button{
+  position: relative;
+  color: rgb(31, 31, 150);
+  background: lightblue;
+  font-size: 18px;
+  padding: 10px 20px;
+  margin-top: 0;
+  margin-left: 20px;
+  border-radius: 5px;
+  border: 2px solid rgb(46, 46, 255);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.button:hover{
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: translateY(-5px);
 }
